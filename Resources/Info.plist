@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleExecutable</key>
+	<string>Fader</string>
+	<key>CFBundleIconFile</key>
+	<string>Fader.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>studio.zypress.fader</string>
+	<key>CFBundleName</key>
+	<string>Fader</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.2.0</string>
+	<key>CFBundleVersion</key>
+	<string>2</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.2</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>Fader adjusts playback volume for selected apps locally. No audio is saved or transmitted.</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+</dict>
+</plist>
